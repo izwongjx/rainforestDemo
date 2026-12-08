@@ -1,4 +1,4 @@
-export function initBookingWidget() {
+﻿export function initBookingWidget() {
   const widget = document.querySelector('.booking-widget');
   if (!widget) return;
 
@@ -92,8 +92,8 @@ export function initBookingWidget() {
       const message = `Hi, I'm interested in booking ${roomName}${bedDetails} for ${guests} guest(s) from ${checkIn} to ${checkOut}. Is it still available?`;
       const encodedMessage = encodeURIComponent(message);
       
-      // WhatsApp number 0126183387 -> 60126183387
-      const waNumber = '60126183387';
+      // WhatsApp number 01120669954 -> 601120669954
+      const waNumber = '601120669954';
       const waUrl = `https://wa.me/${waNumber}?text=${encodedMessage}`;
       
       window.open(waUrl, '_blank');
